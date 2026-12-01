@@ -60,7 +60,7 @@ export function Hero() {
           <span className="backed-name">Fernhollow</span>
         </p>
 
-        <h1 className="headline">
+        <h1 className="headline" aria-label="Smarter Financial Management">
           <span className="headline-line">
             {HEADLINE.slice(0, 2).map((word, i) => (
               <span className="word-mask" key={word.text}>
